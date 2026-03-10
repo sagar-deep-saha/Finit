@@ -1,0 +1,265 @@
+.manufacturing-panel {
+  background: #1a1a1a;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.manufacturing-panel h3 {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #ff6b35;
+  letter-spacing: 0.5px;
+}
+
+.manufacturing-panel .section {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.manufacturing-panel .section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.manufacturing-panel h4 {
+  margin: 0 0 12px 0;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #999;
+  letter-spacing: 0.5px;
+}
+
+.method-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.method-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 8px;
+  background: #2a3a3a;
+  border: 1px solid #3a5a5a;
+  color: #a0d0d0;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.method-btn:hover:not(:disabled) {
+  background: #3a5a5a;
+  color: #e0f0f0;
+  border-color: #4a7a7a;
+}
+
+.method-btn.additive {
+  border-color: #5a4a3a;
+  background: #3a3a2a;
+  color: #d0c0a0;
+}
+
+.method-btn.additive:hover:not(:disabled) {
+  background: #4a4a2a;
+  color: #f0e0b0;
+  border-color: #6a5a3a;
+}
+
+.method-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.method-btn .icon {
+  font-size: 18px;
+}
+
+.method-btn .label {
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.toolpaths-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.toolpath-card {
+  background: #0f0f0f;
+  border: 1px solid #2a2a2a;
+  border-radius: 4px;
+  padding: 12px;
+}
+
+.toolpath-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.method {
+  font-size: 11px;
+  font-weight: 600;
+  color: #4a9eff;
+  text-transform: uppercase;
+}
+
+.time {
+  font-size: 11px;
+  font-weight: 600;
+  color: #ff6b35;
+}
+
+.toolpath-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 11px;
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.detail span:first-child {
+  color: #666;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 10px;
+}
+
+.detail .value {
+  color: #e0e0e0;
+  font-weight: 600;
+  font-family: 'Consolas', monospace;
+}
+
+.toolpath-card .btn-small {
+  width: 100%;
+}
+
+.additive-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.additive-card {
+  background: #0f0f0f;
+  border: 1px solid #2a2a2a;
+  border-radius: 4px;
+  padding: 12px;
+}
+
+.additive-header {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.build-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11px;
+}
+
+.info-item .label {
+  color: #666;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 10px;
+}
+
+.info-item .value {
+  color: #e0e0e0;
+  font-weight: 600;
+  font-family: 'Consolas', monospace;
+}
+
+.support-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: #a0a0a0;
+}
+
+.risk {
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.risk.low {
+  background: #1b5e20;
+  color: #81c784;
+}
+
+.risk.high {
+  background: #6a4e00;
+  color: #ffc107;
+}
+
+.materials-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.material-card {
+  background: #0f0f0f;
+  border: 1px solid #2a2a2a;
+  border-radius: 4px;
+  padding: 12px;
+}
+
+.material-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e0e0e0;
+  margin-bottom: 6px;
+}
+
+.material-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  font-size: 10px;
+  color: #999;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-size: 12px;
+  background: #0f0f0f;
+  border: 1px dashed #2a2a2a;
+  border-radius: 4px;
+}
